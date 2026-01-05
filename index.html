@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>XV de Cami</title>
+
+  <style>
+    body{
+      margin:0;
+      font-family: system-ui, Arial, sans-serif;
+      background:#0b0b12;
+      color:#fff;
+      text-align:center;
+    }
+    .wrap{
+      max-width:900px;
+      margin:auto;
+      padding:40px 20px;
+    }
+    h1{
+      font-size:64px;
+      margin:10px 0;
+      background:linear-gradient(180deg,#fff,#cfd6df);
+      -webkit-background-clip:text;
+      color:transparent;
+    }
+    .card{
+      background:rgba(255,255,255,.08);
+      border-radius:20px;
+      padding:24px;
+      margin:22px 0;
+    }
+    .label{
+      font-weight:700;
+      opacity:.8;
+      margin-bottom:6px;
+    }
+    .btn{
+      display:inline-block;
+      margin:10px;
+      padding:14px 22px;
+      background:#fff;
+      color:#000;
+      text-decoration:none;
+      border-radius:14px;
+      font-weight:800;
+    }
+    .hint{
+      opacity:.6;
+      font-size:13px;
+      margin-top:16px;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="wrap">
+  <p>Mis XV</p>
+  <h1>Cami</h1>
+  <p>Te invito a compartir una noche inolvidable ✨</p>
+
+  <div class="card">
+    <div class="label">📅 Fecha</div>
+    <div>Viernes 20/02/2026</div>
+  </div>
+
+  <div class="card">
+    <div class="label">⏰ Horario</div>
+    <div>22:00 a 05:00</div>
+  </div>
+
+  <div class="card">
+    <div class="label">📍 Dirección</div>
+    <div>Yapeyú 479, Bernal, Buenos Aires</div>
+    <a class="btn" target="_blank"
+       href="https://www.google.com/maps?q=Yapey%C3%BA+479+Bernal+Buenos+Aires">
+      Cómo llegar
+    </a>
+  </div>
+
+  <div class="card">
+    <div class="label">🎩 Dress code</div>
+    <div>Elegante</div>
+  </div>
+
+  <div class="card">
+    <div class="label">🎁 Regalos</div>
+    <p style="line-height:1.6">
+      El regalo más valioso para mí es poder compartir esta noche con vos,
+      celebrando mis 15 años.<br><br>
+      Tu compañía será siempre lo más importante, pero si deseas acompañarme
+      con un regalo, será bienvenido de la forma que elijas.<br><br>
+      Para quienes deseen la opción digital:
+    </p>
+    <strong>camiiferreyraa.mp</strong>
+  </div>
+
+  <a class="btn"
+     href="https://wa.me/5491159595434?text=Hola!%20Confirmo%20asistencia%20a%20los%20XV%20de%20Cami%20✨"
+     target="_blank">
+    Confirmar asistencia
+  </a>
+
+  <div class="hint">
+    🔊 Tocá la pantalla una vez para activar la música
+  </div>
+</div>
+
+<!-- 🎵 MÚSICA -->
+<audio id="music" autoplay muted loop>
+  <!-- empieza desde el segundo 48 (sin intro) -->
+  <source src="diamonds.mp3#t=48" type="audio/mpeg">
+</audio>
+
+<script>
+  // activar sonido en el primer toque
+  document.addEventListener("click", () => {
+    const audio = document.getElementById("music");
+    if (audio.muted) {
+      audio.muted = false;
+      audio.play();
+    }
+  }, { once:true });
+</script>
+
+</body>
+</html>
